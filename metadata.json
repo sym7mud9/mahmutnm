@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Photoshop AI with Nano Banana",
+  "description": "An AI-powered image editing application that allows users to upload two images and use a text prompt to blend them. It uses Google's 'nano banana' model to replace an object in one image with an object from another.",
+  "requestFramePermissions": []
+}
